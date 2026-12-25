@@ -1,0 +1,41 @@
+# Android and Gradle generated files
+.gradle/
+.gradle-local/
+**/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+
+# Local Android Studio and SDK settings
+.idea/
+*.iml
+local.properties
+
+# Signing keys and local secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# Windows build intermediates
+**/bin/
+**/obj/
+*.pdb
+*.user
+*.suo
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
