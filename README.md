@@ -1,5 +1,7 @@
 # Label Printer
 
+<img src="windows/LabelPrinter.png" width="80" alt="Label Printer icon">
+
 Print centered letters and numbers on 58 mm ESC/POS thermal printers. The project includes an Android app for Bluetooth Classic printers and a Windows app for installed Windows printer queues.
 
 ## Features

@@ -334,6 +334,7 @@ namespace WindowsLabelPrinter
         public MainForm()
         {
             Text = "Label Printer"; StartPosition = FormStartPosition.CenterScreen;
+            Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             Font = new Font("Segoe UI", 10); ForeColor = Ink; BackColor = Color.FromArgb(246, 244, 239);
             AutoScaleMode = AutoScaleMode.Dpi; MinimumSize = new Size(820, 600); Size = new Size(1060, 740);
             BuildUi();
